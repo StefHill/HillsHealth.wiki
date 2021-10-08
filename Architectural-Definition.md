@@ -1,5 +1,3 @@
-# Architectural Definition
-
 ## Introduction
 This page will provide a continuous overview of the current project.  It is not intended to replicate or negate the need for a full architectural cycle, but should be seen as an ‘architecture-light’ process that allows the reader to see an up-to-date and clear overview of the deliverable.
 
