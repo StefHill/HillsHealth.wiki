@@ -8,6 +8,4 @@ Richard Smith (former editor of the British Medical Journal)
 
 Evidence-based medicine (EBM) is the gold-standard of health and medical information and provides us with the current best evidence to allow us to make informed decisions about our wellbeing.  As such, the high-level vision for this project is to bring EBM to the lay public in a style that is engaging, contemporary, and accurately reflects the published research. 
 
-![EZmym_NX0AcMKTW](https://user-images.githubusercontent.com/45914355/136615431-af90993d-25c5-401d-a855-f4fa3726db18.jpg)
-
 <p align="center"><img src="https://user-images.githubusercontent.com/45914355/136615431-af90993d-25c5-401d-a855-f4fa3726db18.jpg"></p>
