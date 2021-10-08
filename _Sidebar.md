@@ -1,10 +1,10 @@
 **Project Docs**
 
 * [Home](https://github.com/StefHill/HillsHealth.org/wiki)
-* [Architectural Definition](https://github.com/StefHill/HillsHealth.org/wiki/1.-Architectural-Definition)
-* [Scope Definition](https://github.com/StefHill/HillsHealth.org/wiki/2.-Scope-Definition)
-* [Requirements Definition](https://github.com/StefHill/HillsHealth.org/wiki/3.-Requirements-Definition)
-* [Solution Definition](https://github.com/StefHill/HillsHealth.org/wiki/4.-Solution-Definition)
+* [1. Architectural Definition](https://github.com/StefHill/HillsHealth.org/wiki/1.-Architectural-Definition)
+* [2. Scope Definition](https://github.com/StefHill/HillsHealth.org/wiki/2.-Scope-Definition)
+* [3. Requirements Definition](https://github.com/StefHill/HillsHealth.org/wiki/3.-Requirements-Definition)
+* [4. Solution Definition](https://github.com/StefHill/HillsHealth.org/wiki/4.-Solution-Definition)
 
 **Supporting Docs**
 
