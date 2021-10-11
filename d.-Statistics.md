@@ -42,3 +42,5 @@ Dataset terminology;
 |Detail|To compare data from two groups, particularly when the sample sizes are very different.  Done by scaling all values/frequencies out of 1. <br>Barcharts for - catergorical and discrete data.  Hist & boxplots for - continuous variable<br> |
 |Example|Frequency hist for females and males (note more females involved) - <br> ![image](https://user-images.githubusercontent.com/45914355/136818750-fa41dcae-db9c-48c1-abd2-a1c4689d1416.png) <br> And same for unit area hist (y-axis < 1)- <br> ![image](https://user-images.githubusercontent.com/45914355/136818834-f682a0fe-8232-4d25-a0d2-f7c952174fda.png)<br> Can also compare 2 or more datasets using comparative box plots (Data for unpleasant memories is more spread out (whiskers). Unpleasant memories bar is right skew, pleasant is not symetric, but not enough to indicate a skew) - <br>![image](https://user-images.githubusercontent.com/45914355/136818941-b1f039d5-fe84-4bac-8d95-30b3648a5e2c.png)|
 |Python|<br>|
+
+## Modelling Variation
