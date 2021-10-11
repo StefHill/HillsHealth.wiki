@@ -24,3 +24,15 @@ Dataset terminology;
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136715553-8367cb69-e8bd-4d71-8cd8-d68f60ba556f.png)|
 |Example|In ordered form, quantity prescribed per month over 11 months - 66 72 79 84 102 110 123 144 162 169 414. <br> - quartile <br>![image](https://user-images.githubusercontent.com/45914355/136769389-639ee3a5-132e-4397-b5bf-b64255e87d1b.png) <br> - quartile (if uneven and therefore find quartile between xn and xn+1) ![image](https://user-images.githubusercontent.com/45914355/136769630-e1193521-a276-43d3-a118-31e8913c3962.png)|
 |Python|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
+
+|<img width=75/>|Sample interquartile range <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/136805465-34c0aed8-4a2c-46fe-8eb6-6c3bda26e196.png)|
+|Example|...|
+|Python|<br>|
+
+|<img width=75/>|Sample Standard Deviation <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/136806037-5e7fb3ba-5b5b-44fe-8c18-c5f09879912c.png)|
+|Example|Mean of n=6 scores is 20.3.<br> ![image](https://user-images.githubusercontent.com/45914355/136808687-8bd992f3-448d-4c62-89ce-167fbfb0c632.png) <br> Note that the variance is 8.732. <br> sample interquartile range is usually quoted when the sample median is a good choice of measure of location (it is a resistant measure so if values are removed the IQR does not change much.  Also used for picking out values are certain way along the list of ordered values.  Std dev is not a resistant measure so changes drastically if values removed from calc. The sample standard deviation is usually quoted when the sample mean|
+|Python|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
