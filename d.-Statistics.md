@@ -13,6 +13,12 @@ Dataset terminology;
 
 ## Numerical Summaries
 
+|<img width=75/>|Sample Mean <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/136800610-de200f9b-44c5-452b-8f84-02b8cc959b4e.png)|
+|Python|def mean(x): <br>     """average cost""" <br>     print(sum(x) / len(x)) <br><br> #mean(ActCost)|
+|Example|![image](https://user-images.githubusercontent.com/45914355/136800886-e26b382f-2eba-4640-93d2-36d14ed19cd3.png)|
+
 |<img width=75/>|Sample Quartiles <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136715553-8367cb69-e8bd-4d71-8cd8-d68f60ba556f.png)|
