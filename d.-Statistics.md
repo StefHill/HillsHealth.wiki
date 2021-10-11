@@ -16,5 +16,5 @@ Dataset terminology;
 |<img width=75/>|Sample Quartiles <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136715553-8367cb69-e8bd-4d71-8cd8-d68f60ba556f.png)|
-|Example|...|
+|Example|In ordered form, quantity prescribed per month over 11 months - 66 72 79 84 102 110 123 144 162 169 414. <br> - quartile <br>![image](https://user-images.githubusercontent.com/45914355/136769389-639ee3a5-132e-4397-b5bf-b64255e87d1b.png) <br> - quartile (if uneven and therefore find quartile between xn and xn+1) ![image](https://user-images.githubusercontent.com/45914355/136769630-e1193521-a276-43d3-a118-31e8913c3962.png)|
 |Python|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
