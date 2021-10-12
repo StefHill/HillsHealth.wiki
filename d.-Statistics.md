@@ -60,5 +60,5 @@ Dataset terminology;
 |<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definate integrals <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136971406-00feeda1-1b98-47c8-a641-44ae00871922.png) <br> which can be calculated as follows...<br> ![image](https://user-images.githubusercontent.com/45914355/136971634-c50dafaa-f86f-4499-9a86-946f78a2f4a0.png)|
-|Example|![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png)|
+|Example|![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png)|
 |Code|<br>|
