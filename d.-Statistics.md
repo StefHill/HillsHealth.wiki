@@ -17,31 +17,31 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136800610-de200f9b-44c5-452b-8f84-02b8cc959b4e.png)|
 |Example|![image](https://user-images.githubusercontent.com/45914355/136800886-e26b382f-2eba-4640-93d2-36d14ed19cd3.png)|
-|Python|def mean(x): <br>     """average cost""" <br>     print(sum(x) / len(x)) <br><br> #mean(ActCost)|
+|Code|def mean(x): <br>     """average cost""" <br>     print(sum(x) / len(x)) <br><br> #mean(ActCost)|
 
 |<img width=75/>|Sample Quartiles <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136715553-8367cb69-e8bd-4d71-8cd8-d68f60ba556f.png)|
 |Example|In ordered form, quantity prescribed per month over 11 months - 66 72 79 84 102 110 123 144 162 169 414. <br> - quartile <br>![image](https://user-images.githubusercontent.com/45914355/136769389-639ee3a5-132e-4397-b5bf-b64255e87d1b.png) <br> - quartile (if uneven and therefore find quartile between xn and xn+1) ![image](https://user-images.githubusercontent.com/45914355/136769630-e1193521-a276-43d3-a118-31e8913c3962.png)|
-|Python|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
+|Code|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
 
 |<img width=75/>|Sample interquartile range <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136805465-34c0aed8-4a2c-46fe-8eb6-6c3bda26e196.png)|
 |Example|...|
-|Python|<br>|
+|Code|<br>|
 
 |<img width=75/>|Sample Standard Deviation <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136806037-5e7fb3ba-5b5b-44fe-8c18-c5f09879912c.png)|
 |Example|Mean of n=6 scores is 20.3.<br> ![image](https://user-images.githubusercontent.com/45914355/136808687-8bd992f3-448d-4c62-89ce-167fbfb0c632.png) <br> Note that the variance is 8.732. <br> sample interquartile range is usually quoted when the sample median is a good choice of measure of location (it is a resistant measure so if values are removed the IQR does not change much.  Also used for picking out values are certain way along the list of ordered values.  Std dev is not a resistant measure so changes drastically if values removed from calc. The sample standard deviation is usually quoted when the sample mean|
-|Python|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
+|Code|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
 
 |<img width=75/>|Comparitive Charts <img width=725/>|
 |---|---|
 |Detail|To compare data from two groups, particularly when the sample sizes are very different.  Done by scaling all values/frequencies out of 1. <br>Barcharts for - catergorical and discrete data.  Hist & boxplots for - continuous variable<br> |
 |Example|Frequency hist for females and males (note more females involved) - <br> ![image](https://user-images.githubusercontent.com/45914355/136818750-fa41dcae-db9c-48c1-abd2-a1c4689d1416.png) <br> And same for unit area hist (y-axis < 1)- <br> ![image](https://user-images.githubusercontent.com/45914355/136818834-f682a0fe-8232-4d25-a0d2-f7c952174fda.png)<br> Can also compare 2 or more datasets using comparative box plots (Data for unpleasant memories is more spread out (whiskers). Unpleasant memories bar is right skew, pleasant is not symetric, but not enough to indicate a skew) - <br>![image](https://user-images.githubusercontent.com/45914355/136818941-b1f039d5-fe84-4bac-8d95-30b3648a5e2c.png)|
-|Python|<br>|
+|Code|<br>|
 
 ## Modelling Variation
 
