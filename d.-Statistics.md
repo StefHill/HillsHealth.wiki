@@ -60,5 +60,11 @@ Dataset terminology;
 |<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definate integrals <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136971406-00feeda1-1b98-47c8-a641-44ae00871922.png) <br> which can be calculated as follows...<br> ![image](https://user-images.githubusercontent.com/45914355/136971634-c50dafaa-f86f-4499-9a86-946f78a2f4a0.png)|
-|Example|EVALUATE INTEGRALS... <br>![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br>  <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png)|
+|Example|EVALUATE INTEGRALS... <br>![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035001-d3d7fac1-432c-4fd1-b494-aef33ced4057.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035115-a73b4682-58f5-4037-8695-8982433ea79d.png) <br><br> Practice with Probabilities... <br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png) <br><br>![image](https://user-images.githubusercontent.com/45914355/137035249-535909f5-00f0-4836-a86f-3a6ea515c283.png)|
 |Code|<br>|
+
+|<img width=75/>|Validity of a pdf <img width=725/>|
+|---|---|
+|Detail|Range must be non-negative and must integrate to 1|
+|Example|The range is positive between 20 and 30 as shown below...<br> ![image](https://user-images.githubusercontent.com/45914355/137032138-22d8c8e3-4cf6-4503-ae66-5fb4f67d759c.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137032195-ab9593ca-81c2-4cbc-9a73-8a8d6863c356.png) <br> And the integral does integrate to 1 over it's range as shown below <br> ![image](https://user-images.githubusercontent.com/45914355/137032390-eb9e9b2e-437d-42a9-9639-df97cdd98eb0.png)|
+|Code|..<br>|
