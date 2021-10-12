@@ -63,8 +63,26 @@ Dataset terminology;
 |Example|EVALUATE INTEGRALS... <br>![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035001-d3d7fac1-432c-4fd1-b494-aef33ced4057.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035115-a73b4682-58f5-4037-8695-8982433ea79d.png) <br><br> Practice with Probabilities... <br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png) <br><br>![image](https://user-images.githubusercontent.com/45914355/137035249-535909f5-00f0-4836-a86f-3a6ea515c283.png)|
 |Code|<br>|
 
-|<img width=75/>|Validity of a pdf <img width=725/>|
+|<img width=75/>|Check validity of a pdf <img width=725/>|
 |---|---|
 |Detail|Range must be non-negative and must integrate to 1|
 |Example|The range is positive between 20 and 30 as shown below...<br> ![image](https://user-images.githubusercontent.com/45914355/137032138-22d8c8e3-4cf6-4503-ae66-5fb4f67d759c.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137032195-ab9593ca-81c2-4cbc-9a73-8a8d6863c356.png) <br> And the integral does integrate to 1 over it's range as shown below <br> ![image](https://user-images.githubusercontent.com/45914355/137032390-eb9e9b2e-437d-42a9-9639-df97cdd98eb0.png)|
+|Code|..<br>|
+
+|<img width=75/>|Cumulative Distribution Function (Discrete Case) <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/137036088-357e304c-4c94-4f39-a2ba-f436837abc0e.png)|
+|Example| For an unbiased die, the probability mass function of Y , the score that appears when it is rolled, is given by p(y) = 1/6, y= 1,2,3,4,5,6. The cumulative distribution function is defined by F(y) = P(Y ≤ y).  So F(3) = P(Y ≤ 3) = P(Y = 1 or 2 or 3) = =p(1) + p(2) + p(3) = 3/6 = 1/2 <br><br> ![image](https://user-images.githubusercontent.com/45914355/137036938-123bdff3-82fe-49a3-9e44-3dc790c02f72.png) <br><br> Probability that the score obtained when the die is rolled is at most 2 is P(Y ≤ 2) = F(2) = 1/3.  The probability that the score is less than 5 is P(Y <5) = P(Y ≤ 4) = F(4) = 2/3. The probability that the score is greater than 4 is P(Y >4) = 1−P(Y ≤ 4) = 1−F(4) = 1− 2/3 = 1/3 |
+|Code|..<br>|
+
+|<img width=75/>|Cumulative Distribution Function (Continuous Case) <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/137037348-e770a41f-ceda-4d7e-a1ab-b76c19706e57.png)|
+|Example|POWER CDF <br> random variable X with range (0,1) <br> ![image](https://user-images.githubusercontent.com/45914355/137037884-7b83d764-6415-466e-9e63-e23078d6c0c2.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039141-b4823c75-69fc-41df-83d9-9fd6a0348979.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039179-e5268bd4-ab12-4e89-81a4-bfbe33b9818d.png) <br><br> POLYNOMIAL CDF <br> random variable X with range (1,2) <br> ![image](https://user-images.githubusercontent.com/45914355/137038048-22eb0389-89c4-4e7b-a3ae-e36f637f30b3.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039251-a756e657-ae35-4431-8cf5-7cd0ffa9f54b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039286-99decfd8-d23c-4838-af6c-1c8b93199f73.png)|
+|Code|..<br>|
+
+|<img width=75/>|CDF EXAMPLE <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/137039963-412f7873-3c14-449b-8e33-8840b7d3ea87.png) <br> Calc... a) verify f is a valid pdf, b) show cdf given by <br>![image](https://user-images.githubusercontent.com/45914355/137040154-d14ba973-5310-4872-a76b-6178134cc84b.png) <br> c) What is the probability that the bulldozer’s return time is greater than a minute, d)What is the probability that the bulldozer’s return time is between30 seconds and a minute|
+|Example|![image](https://user-images.githubusercontent.com/45914355/137040309-5c511de7-bf06-4817-9f6f-23ebdf03290b.png)|
 |Code|..<br>|
