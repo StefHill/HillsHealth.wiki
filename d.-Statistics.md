@@ -44,3 +44,21 @@ Dataset terminology;
 |Python|<br>|
 
 ## Modelling Variation
+
+|<img width=75/>|Probability Mass Function (pmf) FOR DISCRETE <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/136955094-3737df8e-7da8-4bae-b24c-aaee5fa9a1cc.png)|
+|Example|Probability of each individual outcome of a variable (P of all individual outcomes = 1 and all outcomes 0 < p(x) <= 1 <br> ![image](https://user-images.githubusercontent.com/45914355/136955774-428b67aa-be7b-48df-9a77-6138ec895061.png) <br> pmf is as below... <br> ![image](https://user-images.githubusercontent.com/45914355/136955664-874a238a-8fa4-4898-aa5c-9b495ef46724.png)|
+|Code|<br>|
+
+|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Indefinate integrals <img width=725/>|
+|---|---|
+|Detail|Calculate the shaded area. *f* is the standard notation for a p.d.f. These are indefinate integrals as we won't specify a range of values for x to integrate <br> ![image](https://user-images.githubusercontent.com/45914355/136959778-dc0edb5d-fbc3-44d1-98a5-832c3a0c73eb.png)|
+|Example|Integrate constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136966382-7a9a3777-b605-44f2-ab46-8537d047f09f.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966513-706c9366-7aba-45ed-862a-b370f463b1d1.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966686-f37d67a8-6b04-4d33-8f84-d544ac7f108a.png) <br> Combine constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136968568-d0f97724-d602-4aa3-bb4b-bd8547dccfb0.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136968670-b8582144-f1fb-418c-a6bd-be770d43ec2e.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136972078-e88a017c-ff10-4ef1-84f5-d2f8bcf26648.png)|
+|Code|<br>|
+
+|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definate integrals <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/136971406-00feeda1-1b98-47c8-a641-44ae00871922.png) <br> which can be calculated as follows...<br> ![image](https://user-images.githubusercontent.com/45914355/136971634-c50dafaa-f86f-4499-9a86-946f78a2f4a0.png)|
+|Example|![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png)|
+|Code|<br>|
