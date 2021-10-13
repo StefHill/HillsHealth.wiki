@@ -45,6 +45,8 @@ Dataset terminology;
 
 ## Modelling Variation
 
+![image](https://user-images.githubusercontent.com/45914355/137209714-3e07d681-c8bf-450f-825e-97b834f9e983.png)
+
 |<img width=75/>|Probability Mass Function (pmf) FOR DISCRETE <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136955094-3737df8e-7da8-4bae-b24c-aaee5fa9a1cc.png)|
