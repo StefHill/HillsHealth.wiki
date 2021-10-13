@@ -91,7 +91,7 @@ Dataset terminology;
 
 ## Models for Discrete Data
 
-![image](https://user-images.githubusercontent.com/45914355/137145296-e8661e43-5cef-45b6-b910-38271d36d8f1.png)
+![image](https://user-images.githubusercontent.com/45914355/137211333-841bc3ed-c860-4e87-a492-97b2cb5422b7.png)
 
 |<img width=75/>|Bernoulli Distribution <img width=725/>|
 |---|---|
