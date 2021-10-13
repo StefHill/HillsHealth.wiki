@@ -86,3 +86,5 @@ Dataset terminology;
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137039963-412f7873-3c14-449b-8e33-8840b7d3ea87.png) <br> Calc... a) verify f is a valid pdf, b) show cdf given by <br>![image](https://user-images.githubusercontent.com/45914355/137040154-d14ba973-5310-4872-a76b-6178134cc84b.png) <br> c) What is the probability that the bulldozer’s return time is greater than a minute, d)What is the probability that the bulldozer’s return time is between30 seconds and a minute|
 |Example|![image](https://user-images.githubusercontent.com/45914355/137040309-5c511de7-bf06-4817-9f6f-23ebdf03290b.png)|
 |Code|..<br>|
+
+## Models for Discrete Data
