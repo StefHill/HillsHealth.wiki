@@ -88,3 +88,17 @@ Dataset terminology;
 |Code|..<br>|
 
 ## Models for Discrete Data
+
+![image](https://user-images.githubusercontent.com/45914355/137145296-e8661e43-5cef-45b6-b910-38271d36d8f1.png)
+
+|<img width=75/>|Bernoulli Distribution <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/137147901-b87b4e6c-5f18-47b5-b468-05d9933705f1.png)|
+|Example|6503 women, 591 of the women were found to have passed menopause <br> If one of these women is chosen at random, calculate the probability that she has passed the menopause <br><br> ![image](https://user-images.githubusercontent.com/45914355/137148432-4c0b09e0-32d9-4500-a531-a9d5ebf5985f.png) <br> Define a variable X to indicate whether a woman randomly chosen from this population has passed the menopause, and write down its probability mass function <br><br> ![image](https://user-images.githubusercontent.com/45914355/137148533-0cc614b8-9315-4bb2-8aa7-b990c63d9ad8.png)|
+|Code|..<br>|
+
+|<img width=75/>|Binomial Probability Distribution <img width=725/>|
+|---|---|
+|Detail|![image](https://user-images.githubusercontent.com/45914355/137150100-6ce53243-6eb2-4ee4-a8b5-9b6e0b54df08.png) <br><br> or written as.. probability of one outcome over the other, and the result of the trial does not affect the result of another trial.  e.g. flip a coin 100 times with p=0.5 per flip.  The outcome of 1 flip does not affect outcome of any other flip (i.e. independent).  This is therefore a binomial distribution with parameters 100 and p=0.5 (X ~ B(100,0.5) |
+|Example|Is a new drug beneficial for a number of patients (i.e. looks at outcome of groups)|
+|Code|..<br>|
