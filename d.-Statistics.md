@@ -17,115 +17,115 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136800610-de200f9b-44c5-452b-8f84-02b8cc959b4e.png)|
 |Example|![image](https://user-images.githubusercontent.com/45914355/136800886-e26b382f-2eba-4640-93d2-36d14ed19cd3.png)|
-|Code|def mean(x): <br>     """average cost""" <br>     print(sum(x) / len(x)) <br><br> #mean(ActCost)|
+|Code/Other|def mean(x): <br>     """average cost""" <br>     print(sum(x) / len(x)) <br><br> #mean(ActCost)|
 
 |<img width=75/>|Sample Quartiles <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136715553-8367cb69-e8bd-4d71-8cd8-d68f60ba556f.png)|
 |Example|In ordered form, quantity prescribed per month over 11 months - 66 72 79 84 102 110 123 144 162 169 414. <br> - quartile <br>![image](https://user-images.githubusercontent.com/45914355/136769389-639ee3a5-132e-4397-b5bf-b64255e87d1b.png) <br> - quartile (if uneven and therefore find quartile between xn and xn+1) ![image](https://user-images.githubusercontent.com/45914355/136769630-e1193521-a276-43d3-a118-31e8913c3962.png)|
-|Code|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
+|Code/Other|def quantile(x, p): <br>"""returns the pth-percentile value in x"""  <br>p_index = int(p * len(x)) <br>print(sorted(x)[p_index]) <br><br>#quantile(ActCost, 0.10)<br>#quantile(ActCost, 0.25)<br>#quantile(ActCost, 0.75)<br>#quantile(ActCost, 0.90)<br>|
 
 |<img width=75/>|Sample interquartile range <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136805465-34c0aed8-4a2c-46fe-8eb6-6c3bda26e196.png)|
 |Example|...|
-|Code|<br>|
+|Code/Other|<br>|
 
 |<img width=75/>|Sample Standard Deviation <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136806037-5e7fb3ba-5b5b-44fe-8c18-c5f09879912c.png)|
 |Example|Mean of n=6 scores is 20.3.<br> ![image](https://user-images.githubusercontent.com/45914355/136808687-8bd992f3-448d-4c62-89ce-167fbfb0c632.png) <br> Note that the variance is 8.732. <br> sample interquartile range is usually quoted when the sample median is a good choice of measure of location (it is a resistant measure so if values are removed the IQR does not change much.  Also used for picking out values are certain way along the list of ordered values.  Std dev is not a resistant measure so changes drastically if values removed from calc. The sample standard deviation is usually quoted when the sample mean|
-|Code|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
+|Code/Other|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
 
-|<img width=75/>|Comparitive Charts <img width=725/>|
+|<img width=75/>|Comparative Charts <img width=725/>|
 |---|---|
-|Detail|To compare data from two groups, particularly when the sample sizes are very different.  Done by scaling all values/frequencies out of 1. <br>Barcharts for - catergorical and discrete data.  Hist & boxplots for - continuous variable<br> |
-|Example|Frequency hist for females and males (note more females involved) - <br> ![image](https://user-images.githubusercontent.com/45914355/136818750-fa41dcae-db9c-48c1-abd2-a1c4689d1416.png) <br> And same for unit area hist (y-axis < 1)- <br> ![image](https://user-images.githubusercontent.com/45914355/136818834-f682a0fe-8232-4d25-a0d2-f7c952174fda.png)<br> Can also compare 2 or more datasets using comparative box plots (Data for unpleasant memories is more spread out (whiskers). Unpleasant memories bar is right skew, pleasant is not symetric, but not enough to indicate a skew) - <br>![image](https://user-images.githubusercontent.com/45914355/136818941-b1f039d5-fe84-4bac-8d95-30b3648a5e2c.png)|
-|Code|<br>|
+|Detail|To compare data from two groups, particularly when the sample sizes are very different.  Done by scaling all values/frequencies out of 1. <br>Barcharts for - categorical and discrete data.  Hist & boxplots for - continuous variable<br> |
+|Example|Frequency hist for females and males (note more females involved) - <br> ![image](https://user-images.githubusercontent.com/45914355/136818750-fa41dcae-db9c-48c1-abd2-a1c4689d1416.png) <br> And same for unit area hist (y-axis < 1)- <br> ![image](https://user-images.githubusercontent.com/45914355/136818834-f682a0fe-8232-4d25-a0d2-f7c952174fda.png)<br> Can also compare 2 or more datasets using comparative box plots (Data for unpleasant memories is more spread out (whiskers). Unpleasant memories bar is right skew, pleasant is not symmetric, but not enough to indicate a skew) - <br>![image](https://user-images.githubusercontent.com/45914355/136818941-b1f039d5-fe84-4bac-8d95-30b3648a5e2c.png)|
+|Code/Other|<br>|
 
 ## Modelling Variation
 
 ![image](https://user-images.githubusercontent.com/45914355/137209714-3e07d681-c8bf-450f-825e-97b834f9e983.png)
 
-|<img width=75/>|Probability Mass Function (pmf) FOR DISCRETE <img width=725/>|
+|<img width=75/>|Probability Mass Function (pmf) FOR DISCRETE <br> (probability of rolling a 6) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136955094-3737df8e-7da8-4bae-b24c-aaee5fa9a1cc.png)|
 |Example|Probability of each individual outcome of a variable (P of all individual outcomes = 1 and all outcomes 0 < p(x) <= 1 <br> ![image](https://user-images.githubusercontent.com/45914355/136955774-428b67aa-be7b-48df-9a77-6138ec895061.png) <br> pmf is as below... <br> ![image](https://user-images.githubusercontent.com/45914355/136955664-874a238a-8fa4-4898-aa5c-9b495ef46724.png)|
-|Code|<br>|
+|Code/Other|<br>|
 
-|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Indefinate integrals <img width=725/>|
+|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Indefinite integrals <img width=725/>|
 |---|---|
-|Detail|Calculate the shaded area. *f* is the standard notation for a p.d.f. These are indefinate integrals as we won't specify a range of values for x to integrate <br> ![image](https://user-images.githubusercontent.com/45914355/136959778-dc0edb5d-fbc3-44d1-98a5-832c3a0c73eb.png)|
+|Detail|Calculate the shaded area. *f* is the standard notation for a p.d.f. These are indefinite integrals as we won't specify a range of values for x to integrate <br> ![image](https://user-images.githubusercontent.com/45914355/136959778-dc0edb5d-fbc3-44d1-98a5-832c3a0c73eb.png)|
 |Example|Integrate constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136966382-7a9a3777-b605-44f2-ab46-8537d047f09f.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966513-706c9366-7aba-45ed-862a-b370f463b1d1.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966686-f37d67a8-6b04-4d33-8f84-d544ac7f108a.png) <br> Combine constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136968568-d0f97724-d602-4aa3-bb4b-bd8547dccfb0.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136968670-b8582144-f1fb-418c-a6bd-be770d43ec2e.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136972078-e88a017c-ff10-4ef1-84f5-d2f8bcf26648.png)|
-|Code|<br>|
+|Code/Other|<br>|
 
-|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definate integrals <img width=725/>|
+|<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definite integrals <br> (probability of being 170.5cm to 184.5 cm tall) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136971406-00feeda1-1b98-47c8-a641-44ae00871922.png) <br> which can be calculated as follows...<br> ![image](https://user-images.githubusercontent.com/45914355/136971634-c50dafaa-f86f-4499-9a86-946f78a2f4a0.png)|
 |Example|EVALUATE INTEGRALS... <br>![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035001-d3d7fac1-432c-4fd1-b494-aef33ced4057.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035115-a73b4682-58f5-4037-8695-8982433ea79d.png) <br><br> Practice with Probabilities... <br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png) <br><br>![image](https://user-images.githubusercontent.com/45914355/137035249-535909f5-00f0-4836-a86f-3a6ea515c283.png)|
-|Code|<br>|
+|Code/Other|<br>|
 
 |<img width=75/>|Check validity of a pdf <img width=725/>|
 |---|---|
 |Detail|Range must be non-negative and must integrate to 1|
 |Example|The range is positive between 20 and 30 as shown below...<br> ![image](https://user-images.githubusercontent.com/45914355/137032138-22d8c8e3-4cf6-4503-ae66-5fb4f67d759c.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137032195-ab9593ca-81c2-4cbc-9a73-8a8d6863c356.png) <br> And the integral does integrate to 1 over it's range as shown below <br> ![image](https://user-images.githubusercontent.com/45914355/137032390-eb9e9b2e-437d-42a9-9639-df97cdd98eb0.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
-|<img width=75/>|Cumulative Distribution Function (Discrete Case) <img width=725/>|
+|<img width=75/>|Cumulative Distribution Function (Discrete Case) <br> (probability of rolling less than 2) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137036088-357e304c-4c94-4f39-a2ba-f436837abc0e.png)|
 |Example| For an unbiased die, the probability mass function of Y , the score that appears when it is rolled, is given by p(y) = 1/6, y= 1,2,3,4,5,6. The cumulative distribution function is defined by F(y) = P(Y ≤ y).  So F(3) = P(Y ≤ 3) = P(Y = 1 or 2 or 3) = =p(1) + p(2) + p(3) = 3/6 = 1/2 <br><br> ![image](https://user-images.githubusercontent.com/45914355/137036938-123bdff3-82fe-49a3-9e44-3dc790c02f72.png) <br><br> Probability that the score obtained when the die is rolled is at most 2 is P(Y ≤ 2) = F(2) = 1/3.  The probability that the score is less than 5 is P(Y <5) = P(Y ≤ 4) = F(4) = 2/3. The probability that the score is greater than 4 is P(Y >4) = 1−P(Y ≤ 4) = 1−F(4) = 1− 2/3 = 1/3 |
-|Code|..<br>|
+|Code/Other|..<br>|
 
-|<img width=75/>|Cumulative Distribution Function (Continuous Case) <img width=725/>|
+|<img width=75/>|Cumulative Distribution Function (Continuous Case) <br> (probability of being under 184.5cm tall) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137037348-e770a41f-ceda-4d7e-a1ab-b76c19706e57.png)|
 |Example|POWER CDF <br> random variable X with range (0,1) <br> ![image](https://user-images.githubusercontent.com/45914355/137037884-7b83d764-6415-466e-9e63-e23078d6c0c2.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039141-b4823c75-69fc-41df-83d9-9fd6a0348979.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039179-e5268bd4-ab12-4e89-81a4-bfbe33b9818d.png) <br><br> POLYNOMIAL CDF <br> random variable X with range (1,2) <br> ![image](https://user-images.githubusercontent.com/45914355/137038048-22eb0389-89c4-4e7b-a3ae-e36f637f30b3.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039251-a756e657-ae35-4431-8cf5-7cd0ffa9f54b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039286-99decfd8-d23c-4838-af6c-1c8b93199f73.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
 |<img width=75/>|CDF EXAMPLE <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137039963-412f7873-3c14-449b-8e33-8840b7d3ea87.png) <br> Calc... a) verify f is a valid pdf, b) show cdf given by <br>![image](https://user-images.githubusercontent.com/45914355/137040154-d14ba973-5310-4872-a76b-6178134cc84b.png) <br> c) What is the probability that the bulldozer’s return time is greater than a minute, d)What is the probability that the bulldozer’s return time is between30 seconds and a minute|
 |Example|![image](https://user-images.githubusercontent.com/45914355/137040309-5c511de7-bf06-4817-9f6f-23ebdf03290b.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
 ## Models for Discrete Data
 
 ![image](https://user-images.githubusercontent.com/45914355/137211333-841bc3ed-c860-4e87-a492-97b2cb5422b7.png)
 
-|<img width=75/>|Bernoulli Distribution <img width=725/>|
+|<img width=75/>|Bernoulli Distribution <br> (probability of flipping heads) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137147901-b87b4e6c-5f18-47b5-b468-05d9933705f1.png)|
 |Example|6503 women, 591 of the women were found to have passed menopause <br> If one of these women is chosen at random, calculate the probability that she has passed the menopause <br><br> ![image](https://user-images.githubusercontent.com/45914355/137148432-4c0b09e0-32d9-4500-a531-a9d5ebf5985f.png) <br> Define a variable X to indicate whether a woman randomly chosen from this population has passed the menopause, and write down its probability mass function <br><br> ![image](https://user-images.githubusercontent.com/45914355/137148533-0cc614b8-9315-4bb2-8aa7-b990c63d9ad8.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
-|<img width=75/>|Binomial Probability Distribution <img width=725/>|
+|<img width=75/>|Binomial Probability Distribution <br> (probability of flipping 14 heads in 20) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137150100-6ce53243-6eb2-4ee4-a8b5-9b6e0b54df08.png) <br><br> or written as.. probability of one outcome over the other, and the result of the trial does not affect the result of another trial.  e.g. flip a coin 100 times with p=0.5 per flip.  The outcome of 1 flip does not affect outcome of any other flip (i.e. independent).  This is therefore a binomial distribution with parameters 100 and p=0.5 (X ~ B(100,0.5) |
 |Example|Is a new drug beneficial for a number of patients (i.e. looks at outcome of groups)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
-|<img width=75/>|Binomial Probability Distribution (probability mass function) <img width=725/>|
+|<img width=75/>|Binomial Probability Distribution (probability mass function) <br> (probability of flipping 14 heads in 20) <img width=725/>|
 |---|---|
 |Detail|..|
 |Example|TWO OUTCOMES...<br> Consider tossing a coin three times and counting the number of heads. The number of heads could be modelled by a binomial distribution with parameters n = 3 and p = 1/2. The possible numbers of heads arising in three tosses of a coin are 0, 1, 2 or 3. So the range of the B(3, 1/2) distribution is {0, 1, 2, 3}. <br> 1 in 3 people will answer Yes to the question 'are you seeking a job outside london'.  What is probability that 2 out 3 people will answer yes? <br><br> Stage 1; calc probability for 1 one combination...<br> ![image](https://user-images.githubusercontent.com/45914355/137169624-7e1ccb77-e4d6-48b8-927b-2bcf7cd2864e.png) <br> Stage 2; multiply by all different ways of getting 2 out of 3 people answering yes.. <br> ![image](https://user-images.githubusercontent.com/45914355/137169690-d2e46657-41d5-41ae-bf0d-01c1ac236a26.png) <br> Stage 3; add together to get P of 2 yeses and one No..<br> ![image](https://user-images.githubusercontent.com/45914355/137169745-1610e050-c103-4c61-9644-769a091dc1ba.png) <br><br> MULTIPLE OUTCOMES... <br> ![image](https://user-images.githubusercontent.com/45914355/137169896-4a013cde-8097-4c6d-9f28-0a3a9eb8687c.png) <br> or in summary... <br> ![image](https://user-images.githubusercontent.com/45914355/137170032-f88f22a6-849b-4be0-a88d-94ab62677852.png) <br> So what about probability of 7 'Yes' and 3 'No' from 10 people? <br> ![image](https://user-images.githubusercontent.com/45914355/137171935-430f0bd6-014e-440d-b813-490b3e227340.png) ![image](https://user-images.githubusercontent.com/45914355/137172223-ea148939-c388-40d3-801a-7a4d6a434904.png) <br><br> CALCULATING BINOMIAL PROBABILITIES <br> ![image](https://user-images.githubusercontent.com/45914355/137172827-7af7f31a-ba76-46ed-a993-4701bead44ce.png) <br><br> EXAMPLE... <br> Eighteen patients are each randomly allocated to one of three groups; there are six to a group. The first group is treated with Drug A and the second with Drug B. Patients in the third group are treated with a placebo.  The percentage of patients in placebo groups who drop out might be about 14%. <br>(a) Using this estimate for the value of the parameter p in a binomial model, calculate the probabilities of the following events for the placebo group in the present study. <br> ![image](https://user-images.githubusercontent.com/45914355/137176249-3bf74de9-e250-45cc-b08a-9b374e026230.png) ![image](https://user-images.githubusercontent.com/45914355/137176310-ca470b82-6a0e-4c28-8ee9-eb8c87632921.png)|
-|Code|..|
+|Code/Other|..|
 
-|<img width=75/>|Binomial Probability Distribution (cumulative distribution function) <img width=725/>|
+|<img width=75/>|Binomial Probability Distribution (cumulative distribution function) <br> (probability of flipping less than 14 heads in 20) <img width=725/>|
 |---|---|
 |Detail|Values within a certain range <br>|
-|Example| If W ∼B(7, 0.6), find the probability P(W ≤ 1). <br> ![image](https://user-images.githubusercontent.com/45914355/137224406-c925cf5e-49d2-488c-9f5a-a44e7fb153c5.png) <br><br> Consider the number of people, Y say, who were considering leaving London, out of a random sample of size 3. The distribution of Y was modelled as B(3, 1/3). What is the probabilitythat either none of, or all of, the people in the sample were considering leaving London? <br> ![image](https://user-images.githubusercontent.com/45914355/137224499-fff856a5-f441-4f3c-a5fa-161b7e4f0486.png)<br><br> If X∼B(6, 0.8), find the probability P(X >4). <br> ![image](https://user-images.githubusercontent.com/45914355/137224543-9a58186c-d648-47dc-89ee-180943518b83.png)|
-|Code|..<br>|
+|Example| If W ∼B(7, 0.6), find the probability P(W ≤ 1). <br> ![image](https://user-images.githubusercontent.com/45914355/137224406-c925cf5e-49d2-488c-9f5a-a44e7fb153c5.png) <br><br> Consider the number of people, Y say, who were considering leaving London, out of a random sample of size 3. The distribution of Y was modelled as B(3, 1/3). What is the probability that either none of, or all of, the people in the sample were considering leaving London? <br> ![image](https://user-images.githubusercontent.com/45914355/137224499-fff856a5-f441-4f3c-a5fa-161b7e4f0486.png)<br><br> If X∼B(6, 0.8), find the probability P(X >4). <br> ![image](https://user-images.githubusercontent.com/45914355/137224543-9a58186c-d648-47dc-89ee-180943518b83.png)|
+|Code/Other|..<br>|
 
 |<img width=75/>|Geometric Probability Model (how many trials until we get a success) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137298318-7acca9b1-9d76-45d1-bad8-1429da543dde.png)|
 |Example|What is the probability that you start playing with the first roll of the die? <br> P(N = 1) = p = 1/6 = 0.167 <br> What is the probability that you start playing only with your second roll of the die? <br> P(N = 2) = (1 − p) p = 5/6 × 1/6 = 5/36 = 0.139. <br> What is the probability that you start playing only with your eighth roll of the die? <br> P(N = 8) = (1 − p)*7p = (5/6)*7 × 1/6 = 0.047 <br> Note X = 3 if the first two trials are failures and the third is a success. <br> As shown below, most likely to get a success on the 1st attempt, and then P decreases <br> ![image](https://user-images.githubusercontent.com/45914355/137300003-4f78a64c-aa8c-481f-ba80-bd0a2ee4248c.png) <br><br> Suppose that the proportion of defective silicon chips leaving a factory’s assembly line is 0.012. A quality inspector collects a random sample: she examines chips until she finds a defective one. What is the probability that she examines exactly ten chips? <br> ![image](https://user-images.githubusercontent.com/45914355/137300352-4a81629b-8db7-4dfe-a384-a912fd57bb4e.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
 
 
 |<img width=75/>|Geometric Probability Model - cdf (more/less that n trials until we get a success) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137301169-df6a1872-cb65-4619-8bcd-a0006cff06cf.png)|
 |Example| Let N be the number of rolls of the die needed to obtain a six; then N ∼ G (1/6). <br> What is the probability that you will have to roll the die at most four times? <br> ![image](https://user-images.githubusercontent.com/45914355/137301926-92d22cc3-2547-427c-b5e1-a6741eb155b9.png) <br><br> What is the probability that you will have to roll the die fewer than ten times? <br> ![image](https://user-images.githubusercontent.com/45914355/137301965-d15ed0a4-9d78-49a6-8f1f-293d895a21eb.png) <br><br> What is the probability that you will still be waiting to start playing after five rolls of the die? <br> ![image](https://user-images.githubusercontent.com/45914355/137302040-5ba78cd0-78d0-4a82-baf1-a445b360e01b.png) <br><br> The proportion of defective silicon chips leaving a factory’s assembly line is 0.012. The quality inspector collects a daily random sample. She examines sampled chips in the order in which they come off the assembly line until she finds one that is defective. She decides that she will halt production if fewer than six chips need examining. What percentage of her daily visits result in a halt in production? <br> ![image](https://user-images.githubusercontent.com/45914355/137302561-785602c7-e543-4223-91ce-81f6fee754e1.png) <br><br> EXAMPLE... <br>  Suppose that the probability of a boy is 18/35 and that of a girl is 17/35. <br> What is the distribution of Y, the size of such a family? <br> ![image](https://user-images.githubusercontent.com/45914355/137313999-b30c7dcf-45d9-4e54-a6f2-854d93962e60.png) <br> <br> What proportion of completed families would contain the following? <br> (i) Two children <br> ![image](https://user-images.githubusercontent.com/45914355/137314050-a3075ff8-29e6-4e61-b5a5-75a4cda1798c.png) <br> <br>  (ii) Four children. <br> ![image](https://user-images.githubusercontent.com/45914355/137314087-3303dde5-d6ad-4c26-b984-23dfbbd83776.png) <br> <br>  What proportion of completed families would contain fewer than four children? <br> ![image](https://user-images.githubusercontent.com/45914355/137314111-e5608a8b-9f49-4da6-80e9-c52cb465a2ca.png)|
-|Code|..<br>|
+|Code/Other|..<br>|
