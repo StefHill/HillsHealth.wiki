@@ -91,7 +91,7 @@ Dataset terminology;
 
 ## Models for Discrete Data
 
-![image](https://user-images.githubusercontent.com/45914355/137211333-841bc3ed-c860-4e87-a492-97b2cb5422b7.png)
+![image](https://user-images.githubusercontent.com/45914355/137456319-3acdac94-958f-465d-afd1-fa9a5982c300.png)
 
 |<img width=75/>|Bernoulli Distribution <br> (probability of flipping heads) <img width=725/>|
 |---|---|
