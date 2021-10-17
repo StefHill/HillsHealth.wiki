@@ -11,5 +11,6 @@
 * [Pipeline](https://github.com/StefHill/HillsHealth.org/wiki/a.-Pipeline)
 * [Data Science](https://github.com/StefHill/HillsHealth.org/wiki/b.-Data-Science)
 * [NLP](https://github.com/StefHill/HillsHealth.org/wiki/c.-NLP-Systematic-Reviews)
-* [Statistics](https://github.com/StefHill/HillsHealth.org/wiki/d.-Statistics)
+* [Statistics - Data](https://github.com/StefHill/HillsHealth.org/wiki/d.-Statistics)
+* [Statistics - Practical](https://github.com/StefHill/HillsHealth/wiki/e.-Statistics-(Practical-Modern))
 * [GP Data Wales](https://github.com/StefHill/HillsHealth.org/wiki/e.-Data-GP-Wales-Prescription-Data)
