@@ -1,5 +1,3 @@
-## Analysing Data
-
 #### Exploring and interpreting data
 Dataset terminology; 
 * Observations (or cases, or sampling units) refer to objects (people, countries, . . . ) on which characteristics are recorded. 
