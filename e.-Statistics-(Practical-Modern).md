@@ -42,6 +42,8 @@
 |Example| Conditional probabilities of discrete data <br> 1760 people admitted to hospital with asthma - <br>![image](https://user-images.githubusercontent.com/45914355/137954324-6d8591c4-367a-4f10-ba74-a8ef94531f50.png) <br> a. estimate the probability that a person admitted to hospital for asthma is male <br>b. Estimate the probability that a person admitted to hospital for asthma, who is aged between 0 and 19 years, is male<br> c. What do the probabilities you estimated in parts (a) and (b) suggest about the relationship, if any, between age and gender in persons admitted to hospital for asthma? <br><br> ![image](https://user-images.githubusercontent.com/45914355/137954565-46c72a38-d8be-48d3-9e10-99acabbdafa0.png)|
 |Code|..<br>|
 
+## Medical Statistics
+
 |<img width=75/>|Measures of Association - Relative Risk and Odds Ratio <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/138123665-dc18490e-cc22-49ff-94ec-782a3d7f41f7.png)|
