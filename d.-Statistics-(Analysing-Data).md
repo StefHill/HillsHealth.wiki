@@ -1,4 +1,4 @@
-#### Exploring and interpreting data
+## Exploring and interpreting data
 Dataset terminology; 
 * Observations (or cases, or sampling units) refer to objects (people, countries, . . . ) on which characteristics are recorded. 
 * Variables are the characteristics recorded, and the pattern of variation of a variable is its distribution. 
@@ -8,8 +8,6 @@ Dataset terminology;
 * A variable is **categorical** if its values indicate to which group an observation belongs. 
 * A categorical variable is **ordinal** if its values correspond to labels which have a natural ordering (agree, mildly agree, mildly disagree, disagree). 
 * A categorical variable is **nominal** if its values correspond to labels but the labels do not have a natural ordering (woodland, swamp, desert).
-
-## Numerical Summaries
 
 |<img width=75/>|Sample Mean <img width=725/>|
 |---|---|
