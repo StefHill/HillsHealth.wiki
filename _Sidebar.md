@@ -12,5 +12,5 @@
 * [Data Science](https://github.com/StefHill/HillsHealth.org/wiki/b.-Data-Science)
 * [NLP](https://github.com/StefHill/HillsHealth.org/wiki/c.-NLP-Systematic-Reviews)
 * [Statistics - Data](https://github.com/StefHill/HillsHealth/wiki/d.-Statistics-(Analysing-Data))
-* [Statistics - Practical](https://github.com/StefHill/HillsHealth/wiki/e.-Statistics-(Practical-Modern))
+* [Statistics - Practical - Medical](https://github.com/StefHill/HillsHealth/wiki/e.-Statistics---Practical---Medical)
 * [GP Data Wales](https://github.com/StefHill/HillsHealth/wiki/f.-Data-GP-Wales-Prescription-Data)
