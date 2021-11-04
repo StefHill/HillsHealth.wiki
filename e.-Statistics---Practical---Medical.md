@@ -42,7 +42,7 @@
 |Example| Conditional probabilities of discrete data <br> 1760 people admitted to hospital with asthma - <br>![image](https://user-images.githubusercontent.com/45914355/137954324-6d8591c4-367a-4f10-ba74-a8ef94531f50.png) <br> a. estimate the probability that a person admitted to hospital for asthma is male <br>b. Estimate the probability that a person admitted to hospital for asthma, who is aged between 0 and 19 years, is male<br> c. What do the probabilities you estimated in parts (a) and (b) suggest about the relationship, if any, between age and gender in persons admitted to hospital for asthma? <br><br> ![image](https://user-images.githubusercontent.com/45914355/138566081-c575a448-2600-487c-b666-1e125eb7fac2.png) <br> (c) The estimate of the conditional probability in part (b) is larger than the estimate of the probability in part (a). This suggests that the gender distribution may depend on the age group, and hence that age and gender may be related in hospital admissions for asthma. However, it is possible that the difference between the two estimates is due to random variation. (In fact, a formal significance test indicates that it is unlikely that this is the case.)|
 |Code|..<br>|
 
-## Medical Statistics
+## Cohort Studies and Case-Control Studies
 
 |<img width=75/>|Measures of Association - Relative Risk and Odds Ratio <img width=725/>|
 |---|---|
