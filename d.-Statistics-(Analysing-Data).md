@@ -77,7 +77,7 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137037348-e770a41f-ceda-4d7e-a1ab-b76c19706e57.png)|
 |Example|**POWER CDF** <br> random variable X with range (0,1) <br> ![image](https://user-images.githubusercontent.com/45914355/137037884-7b83d764-6415-466e-9e63-e23078d6c0c2.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039141-b4823c75-69fc-41df-83d9-9fd6a0348979.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039179-e5268bd4-ab12-4e89-81a4-bfbe33b9818d.png) <br><br> **POLYNOMIAL CDF** <br> random variable X with range (1,2) <br> ![image](https://user-images.githubusercontent.com/45914355/137038048-22eb0389-89c4-4e7b-a3ae-e36f637f30b3.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137039251-a756e657-ae35-4431-8cf5-7cd0ffa9f54b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137039286-99decfd8-d23c-4838-af6c-1c8b93199f73.png)|
-|Code/Other|..<br>|
+|Code/Other|https://www.youtube.com/watch?v=4BswLMKgXzU|
 
 |<img width=75/>|CDF EXAMPLE <img width=725/>|
 |---|---|
