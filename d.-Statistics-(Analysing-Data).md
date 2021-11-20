@@ -31,7 +31,7 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136806037-5e7fb3ba-5b5b-44fe-8c18-c5f09879912c.png)|
 |Example|Mean of n=6 scores is 20.3.<br> ![image](https://user-images.githubusercontent.com/45914355/136808687-8bd992f3-448d-4c62-89ce-167fbfb0c632.png) <br> Note that the variance is 8.732. <br> sample interquartile range is usually quoted when the sample median is a good choice of measure of location (it is a resistant measure so if values are removed the IQR does not change much.  Also used for picking out values are certain way along the list of ordered values.  Std dev is not a resistant measure so changes drastically if values removed from calc. The sample standard deviation is usually quoted when the sample mean|
-|Code/Other|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)|
+|Code/Other|def standard_deviation(x):<br>"""standard deviation"""<br>return math.sqrt(variance(x))<br><br>#standard_deviation(ActCost)<br><br>https://www.youtube.com/watch?v=IaTFpp-uzp0|
 
 |<img width=75/>|Comparative Charts <img width=725/>|
 |---|---|
@@ -47,31 +47,31 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136955094-3737df8e-7da8-4bae-b24c-aaee5fa9a1cc.png)|
 |Example|Probability of each individual outcome of a variable (P of all individual outcomes = 1 and all outcomes 0 < p(x) <= 1 <br> ![image](https://user-images.githubusercontent.com/45914355/136955774-428b67aa-be7b-48df-9a77-6138ec895061.png) <br> pmf is as below... <br> ![image](https://user-images.githubusercontent.com/45914355/136955664-874a238a-8fa4-4898-aa5c-9b495ef46724.png)|
-|Code/Other|<br>|
+|Code/Other|https://www.youtube.com/watch?v=CUXh1b22v9M|
 
 |<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Indefinite integrals <img width=725/>|
 |---|---|
 |Detail|Calculate the shaded area. *f* is the standard notation for a p.d.f. These are indefinite integrals as we won't specify a range of values for x to integrate <br> ![image](https://user-images.githubusercontent.com/45914355/136959778-dc0edb5d-fbc3-44d1-98a5-832c3a0c73eb.png)|
 |Example|Integrate constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136966382-7a9a3777-b605-44f2-ab46-8537d047f09f.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966513-706c9366-7aba-45ed-862a-b370f463b1d1.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136966686-f37d67a8-6b04-4d33-8f84-d544ac7f108a.png) <br> Combine constants and powers in the polynomial <br> ![image](https://user-images.githubusercontent.com/45914355/136968568-d0f97724-d602-4aa3-bb4b-bd8547dccfb0.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136968670-b8582144-f1fb-418c-a6bd-be770d43ec2e.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136972078-e88a017c-ff10-4ef1-84f5-d2f8bcf26648.png)|
-|Code/Other|<br>|
+|Code/Other|https://www.youtube.com/watch?v=e1nxhJQyLYI|
 
 |<img width=75/>|Probability Density Function (pdf) FOR CONTINUOUS.  Definite integrals <br> (probability of being 170.5cm to 184.5 cm tall) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136971406-00feeda1-1b98-47c8-a641-44ae00871922.png) <br> which can be calculated as follows...<br> ![image](https://user-images.githubusercontent.com/45914355/136971634-c50dafaa-f86f-4499-9a86-946f78a2f4a0.png)|
 |Example|EVALUATE INTEGRALS... <br>![image](https://user-images.githubusercontent.com/45914355/136971834-25e8c51b-58ab-4eba-8c71-9d53eaad307b.png) <br> ![image](https://user-images.githubusercontent.com/45914355/136974209-adaae539-8774-4bae-81d1-a18eb4450d4d.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035001-d3d7fac1-432c-4fd1-b494-aef33ced4057.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137035115-a73b4682-58f5-4037-8695-8982433ea79d.png) <br><br> Practice with Probabilities... <br> ![image](https://user-images.githubusercontent.com/45914355/136979024-162d3f42-9848-4d61-8af1-b23004bc19c6.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/136979729-1ed2c27c-8109-47d5-af2c-bc3afcf98107.png) <br><br>![image](https://user-images.githubusercontent.com/45914355/137035249-535909f5-00f0-4836-a86f-3a6ea515c283.png)|
-|Code/Other|<br>|
+|Code/Other|https://www.youtube.com/watch?v=QKA4HNEw3aY|
 
 |<img width=75/>|Check validity of a pdf <img width=725/>|
 |---|---|
 |Detail|Range must be non-negative and must integrate to 1|
 |Example|The range is positive between 20 and 30 as shown below...<br> ![image](https://user-images.githubusercontent.com/45914355/137032138-22d8c8e3-4cf6-4503-ae66-5fb4f67d759c.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137032195-ab9593ca-81c2-4cbc-9a73-8a8d6863c356.png) <br> And the integral does integrate to 1 over it's range as shown below <br> ![image](https://user-images.githubusercontent.com/45914355/137032390-eb9e9b2e-437d-42a9-9639-df97cdd98eb0.png)|
-|Code/Other|..<br>|
+|Code/Other|https://www.youtube.com/watch?v=jUFbY5u-DMs|
 
 |<img width=75/>|Cumulative Distribution Function (Discrete Case) <br> (probability of rolling less than 2) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137036088-357e304c-4c94-4f39-a2ba-f436837abc0e.png)|
 |Example| For an unbiased die, the probability mass function of Y , the score that appears when it is rolled, is given by p(y) = 1/6, y= 1,2,3,4,5,6. The cumulative distribution function is defined by F(y) = P(Y ≤ y).  So F(3) = P(Y ≤ 3) = P(Y = 1 or 2 or 3) = =p(1) + p(2) + p(3) = 3/6 = 1/2 <br><br> ![image](https://user-images.githubusercontent.com/45914355/137036938-123bdff3-82fe-49a3-9e44-3dc790c02f72.png) <br><br> Probability that the score obtained when the die is rolled is at most 2 is P(Y ≤ 2) = F(2) = 1/3.  The probability that the score is less than 5 is P(Y <5) = P(Y ≤ 4) = F(4) = 2/3. The probability that the score is greater than 4 is P(Y >4) = 1−P(Y ≤ 4) = 1−F(4) = 1− 2/3 = 1/3 |
-|Code/Other|..<br>|
+|Code/Other|https://www.youtube.com/watch?v=4QeL1ma_XJ0|
 
 |<img width=75/>|Cumulative Distribution Function (Continuous Case) <br> (probability of being under 184.5cm tall) <img width=725/>|
 |---|---|
