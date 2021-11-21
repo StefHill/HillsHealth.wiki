@@ -22,7 +22,7 @@
 |---|---|
 |Detail|Central limit therom - the more random samples then the closer we will get to a normal distribution <br> ![image](https://user-images.githubusercontent.com/45914355/137922206-c95dfb41-cf15-46c4-8538-0b68c6480b77.png) <br><br> Sampling distribution of the mean - distribution of the mean for all possible samples of size n from the population.  Values include... <br> Mean of the Sampling Dist - ![image](https://user-images.githubusercontent.com/45914355/137922733-b362acd2-8da5-4f3d-b12f-5ba6d82a050c.png) <br> Variance of the sampling dist - ![image](https://user-images.githubusercontent.com/45914355/137922841-5b66124a-51b5-4fd8-a659-7b3950aca3ff.png) <br><br> Std deviation/standard error of the sampling dist - σ/√n or s/√n|
 |Example|The number of admissions for asthma on each of 1643 days with the sample variance is 1.285. Estimate the standard error of the mean daily number of admissions - <br> ![image](https://user-images.githubusercontent.com/45914355/137926189-ccb99a15-ebb8-4bc9-b311-4f6fddb65573.png) |
-|Code|..<br>|
+|Code|https://www.youtube.com/watch?v=Xd0_kez9smk|
 
 |<img width=75/>|Confidence Intervals <img width=725/>|
 |---|---|
