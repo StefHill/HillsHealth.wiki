@@ -10,7 +10,7 @@
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137645320-d9ae8770-4190-43d1-94e0-5f08d9896c6e.png)|
 |Example|..|
-|Code|..|
+|Code|binomial distribution pmf;https://www.youtube.com/watch?v=3PWKQiLK41M <br>poisson distribution pmf;https://www.youtube.com/watch?v=jmqZG6roVqU <br>discrete uniform distribution pmf;https://www.youtube.com/watch?v=do-rcphM6s8|
 
 |<img width=75/>|Continuous (pdf of different distributions) <img width=725/>|
 |---|---|
