@@ -16,7 +16,7 @@
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137644771-1c94306e-5b53-425c-83f7-b37cc3074e66.png)|
 |Example|Exponential model - a long tail to the right, and the mode is close to zero.  The mean and standard deviation of an exponential distribution are equal. The mode of an exponential distribution is zero|
-|Code|..<br>|
+|Code|standard normal distribution pdf;https://www.youtube.com/watch?v=jZ1TrgT_D3M <br>exponential distribution pdf;https://www.youtube.com/watch?v=J3KSjZFVbis <br>continuous uniform distribution pdf;https://www.youtube.com/watch?v=KfunVw-0AH0 <br>|
 
 |<img width=75/>|Central Limit Therom <img width=725/>|
 |---|---|
