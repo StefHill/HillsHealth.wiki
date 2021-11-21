@@ -180,7 +180,7 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/141649704-9befe20a-f706-451b-8b76-788269340467.png) <br>  ![image](https://user-images.githubusercontent.com/45914355/141649721-8de8a635-1ced-431e-a926-032d0cdb2ed7.png)|
 |Example|**Variance and SD of continuous uniform distribution...**<br>(a) If the position, X, of a fault in a cable of length 40 metres might be modelled by a continuous uniform distribution on (0, 40). And the mean position of a fault was at 20 metres. What is the variance of the position of the fault?<br>![image](https://user-images.githubusercontent.com/45914355/141649862-11828ac8-2fbd-4223-a430-3afc4cdcf70d.png)<br>(b) What is the variance of a random variable Y which follows the standard continuous uniform distribution with a = 0, b = 1? What is the standard deviation of Y?<br> ![image](https://user-images.githubusercontent.com/45914355/141649871-0e4d1698-70ca-49c2-a41e-6817110f9908.png) <br>(c) Someone claims that the standard deviation of the U(a, b) distribution is (a − b)/ √ 12. Explain why this cannot be correct, and give the correct formula for the standard deviation.<br> (c) The standard deviation of the U(a, b) distribution cannot be (a−b)/ √ 12 because this is a negative quantity: a < b. The standard deviation of the U(a, b) distribution is (b−a)/ √ 12: always take the non-negative square root of the variance.|
-|Code|..<br>|
+|Code|Random; https://www.youtube.com/watch?v=CRGZ_q67YOQ<br>Uniform; https://www.youtube.com/watch?v=KfunVw-0AH0 (22mins)|
 
 |<img width=75/>|Means and variances of linear functions <img width=725/>|
 |---|---|
