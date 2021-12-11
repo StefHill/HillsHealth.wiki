@@ -9,7 +9,7 @@
 **Supporting Docs**
 
 * [Pipeline](https://github.com/StefHill/HillsHealth.org/wiki/a.-Pipeline)
-* [Statistics - Data#1](https://github.com/StefHill/HillsHealth/wiki/d.-Statistics-(Analysing-Data))
+* [Statistics - Data 1](https://github.com/StefHill/HillsHealth/wiki/d.-Statistics-(Analysing-Data))
 * [Statistics - Medical](https://github.com/StefHill/HillsHealth/wiki/e.-Statistics-Medical)
 * [Data Science](https://github.com/StefHill/HillsHealth.org/wiki/b.-Data-Science)
 * [NLP](https://github.com/StefHill/HillsHealth.org/wiki/c.-NLP-Systematic-Reviews)
