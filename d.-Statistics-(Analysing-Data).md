@@ -27,7 +27,7 @@ Dataset terminology;
 |Example|...|
 |Code/Other|<br>|
 
-|<img width=75/>|Sample Standard Deviation <img width=725/>|
+|<img width=75/>|Sample Standard Deviation <br> Amount of variance. Low SD means data is clustered around the mean <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/136806037-5e7fb3ba-5b5b-44fe-8c18-c5f09879912c.png)|
 |Example|Mean of n=6 scores is 20.3.<br> ![image](https://user-images.githubusercontent.com/45914355/136808687-8bd992f3-448d-4c62-89ce-167fbfb0c632.png) <br> Note that the variance is 8.732. <br> sample interquartile range is usually quoted when the sample median is a good choice of measure of location (it is a resistant measure so if values are removed the IQR does not change much.  Also used for picking out values are certain way along the list of ordered values.  Std dev is not a resistant measure so changes drastically if values removed from calc. The sample standard deviation is usually quoted when the sample mean|
