@@ -132,19 +132,19 @@ Dataset terminology;
 |Example|Number of claims made to an insurance company - distribution can be modelled by a Poisson distribution with parameter λ = 0.5 (note that lambda is same as variance). <br> Probability that no claims are made <br> ![image](https://user-images.githubusercontent.com/45914355/137336483-be1d73af-d995-44d7-a96a-b4c0874e232f.png) <br><br> Probability that one claim is made <br>![image](https://user-images.githubusercontent.com/45914355/137336543-0cc6afea-d057-415c-ba85-b1d14dcb82b5.png) <br><br> probability that more than one claim is made <br> ![image](https://user-images.githubusercontent.com/45914355/137336584-66e52a57-bf38-416c-a88f-65521e968d47.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137343528-7af50150-3942-4c50-8400-d742e7ea74ae.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137343690-24e17806-7e76-4acd-aa92-05b7c5cefe88.png)|
 |Code/Other|https://www.youtube.com/watch?v=cPOChr_kuQs|
 
-|<img width=75/>|Uniformity - discrete uniform distribution <br>(calc probability of random variable whose realisation all have equal likelihood (i.e rolling a 6 on a die)<img width=725/>|
+|<img width=75/>|Uniformity - discrete uniform distribution <br>(calc p of random variable whose realisation all have equal likelihood (i.e rolling a 6 on a die))<img width=725/>|
 |---|---|
 |Detail|Any outcome as likely as any other <br> ![image](https://user-images.githubusercontent.com/45914355/137344802-07c5baf6-518d-4430-a7fb-651ff5748611.png)|
 |Example|..|
 |Code/Other|https://www.youtube.com/watch?v=pc92J_DIwZo|
 
-|<img width=75/>|Uniformity - discrete uniform distribution - cdf <img width=725/>|
+|<img width=75/>|Uniformity - discrete uniform distribution - cdf <br>(calc cumulative p of random variable whose realisation all have equal likelihood (i.e getting number <20 in bingo)) <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137345485-5f7a4b95-ca51-4bf8-b2d4-155633259747.png)|
 |Example|In a bingo game of balls 1 to 90, with Y being the first ball drawn...<br> Write down the p.d.f. and c.d.f. of Y.<br> ![image](https://user-images.githubusercontent.com/45914355/137346354-51c919ab-da2b-464e-8755-a78c27b23250.png) <br><br> What are P(Y ≤ 20) and P(Y ≤ 35)? Hence determine P(21 ≤ Y ≤ 35).<br> ![image](https://user-images.githubusercontent.com/45914355/137346476-558f8db6-60df-4121-a03d-ffef5595c3f0.png)|
 |Code/Other|https://www.youtube.com/watch?v=KfunVw-0AH0|
 
-|<img width=75/>|Continuous uniform distribution - pdf <img width=725/>|
+|<img width=75/>|Continuous uniform distribution - pdf <br>(calc p when data is uniform (i.e getting number <20 in bingo))<img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137347598-ec627f20-127c-47b5-ad63-2de2267f758f.png)|
 |Example|One fault in 40m long cable.  X is the meters along the cable to the fault.  What is the pdf? <br> ![image](https://user-images.githubusercontent.com/45914355/137348028-642c2b52-eda8-4c66-9346-77bd10fb67ed.png)  <br><br>  This time the cable is difficult to get to between 20 and 30 meters - what is probability that fault is in this difficult to access part? <br> ![image](https://user-images.githubusercontent.com/45914355/137348461-ba45adac-adee-4122-a5e6-d630a0d0114c.png) <br><br> Or in 100m cable, the fault is somewhere between 50m and the end of the cable <br> ![image](https://user-images.githubusercontent.com/45914355/137348969-8b542447-cd31-42ba-85d9-7eb173ad1bcc.png)|
@@ -153,7 +153,7 @@ Dataset terminology;
 |<img width=75/>|Continuous uniform distribution - cdf <img width=725/>|
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137349172-25c5f833-4feb-4237-a132-0da1a3363acb.png)|
-|Example|A single fault in a cable of length 100 m, and assume that X ∼ U(0, 100). Use the c.d.f. of X to obtain the following probabilities- <br>The probability that X is less than 25 m<br> ![image](https://user-images.githubusercontent.com/45914355/137350396-ebb7c188-cb12-4141-8287-0954273bece2.png) <br><br> The probability that X is more than 75 m <br> ![image](https://user-images.githubusercontent.com/45914355/137350438-035fc4a3-58f7-4365-b474-7f19656b84f9.png) <br><br> The probability that X is between 15 m and 35 m <br> ![image](https://user-images.githubusercontent.com/45914355/137350485-3c76a609-72b1-45af-b187-16da7ecf2b18.png) <br><br> A patient spendsin the waiting room at a dentist’s surgery varies between 2 minutes and 20 minutes. The random variable W represents the time a patient has to wait. <br> ![image](https://user-images.githubusercontent.com/45914355/137350826-f69c38e7-3bec-4019-ab00-276c41085249.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137350898-b4f36c73-e4e1-4667-8e7c-7896a5aa506f.png)|
+|Example|A single fault in a cable of length 100 m, and assume that X ∼ U(0, 100). Use the c.d.f. of X to obtain the following probabilities- <br>The probability that X is less than 25 m<br> ![image](https://user-images.githubusercontent.com/45914355/137350396-ebb7c188-cb12-4141-8287-0954273bece2.png) <br><br> The probability that X is more than 75 m <br> ![image](https://user-images.githubusercontent.com/45914355/137350438-035fc4a3-58f7-4365-b474-7f19656b84f9.png) <br><br> The probability that X is between 15 m and 35 m <br> ![image](https://user-images.githubusercontent.com/45914355/137350485-3c76a609-72b1-45af-b187-16da7ecf2b18.png) <br><br> A patient spends in the waiting room at a dentist’s surgery varies between 2 minutes and 20 minutes. The random variable W represents the time a patient has to wait. <br> ![image](https://user-images.githubusercontent.com/45914355/137350826-f69c38e7-3bec-4019-ab00-276c41085249.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137350898-b4f36c73-e4e1-4667-8e7c-7896a5aa506f.png)|
 |Code/Other|https://www.youtube.com/watch?v=7MZg0MEi6XI|
 
 ## Population means and variances
