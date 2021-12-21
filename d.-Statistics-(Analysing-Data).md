@@ -132,7 +132,7 @@ Dataset terminology;
 |Example|Number of claims made to an insurance company - distribution can be modelled by a Poisson distribution with parameter λ = 0.5 (note that lambda is same as variance). <br> Probability that no claims are made <br> ![image](https://user-images.githubusercontent.com/45914355/137336483-be1d73af-d995-44d7-a96a-b4c0874e232f.png) <br><br> Probability that one claim is made <br>![image](https://user-images.githubusercontent.com/45914355/137336543-0cc6afea-d057-415c-ba85-b1d14dcb82b5.png) <br><br> probability that more than one claim is made <br> ![image](https://user-images.githubusercontent.com/45914355/137336584-66e52a57-bf38-416c-a88f-65521e968d47.png) <br><br> ![image](https://user-images.githubusercontent.com/45914355/137343528-7af50150-3942-4c50-8400-d742e7ea74ae.png) <br> ![image](https://user-images.githubusercontent.com/45914355/137343690-24e17806-7e76-4acd-aa92-05b7c5cefe88.png)|
 |Code/Other|https://www.youtube.com/watch?v=cPOChr_kuQs|
 
-|<img width=75/>|Uniformity - discrete uniform distribution <img width=725/>|
+|<img width=75/>|Uniformity - discrete uniform distribution <br>(calc probability of random variable whose realisation all have equal likelihood (i.e rolling a 6 on a die)<img width=725/>|
 |---|---|
 |Detail|Any outcome as likely as any other <br> ![image](https://user-images.githubusercontent.com/45914355/137344802-07c5baf6-518d-4430-a7fb-651ff5748611.png)|
 |Example|..|
