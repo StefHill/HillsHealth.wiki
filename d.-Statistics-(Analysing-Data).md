@@ -117,7 +117,8 @@ Dataset terminology;
 |---|---|
 |Detail|![image](https://user-images.githubusercontent.com/45914355/137298318-7acca9b1-9d76-45d1-bad8-1429da543dde.png)|
 |Example|What is the probability that you start playing with the first roll of the die? <br> P(N = 1) = p = 1/6 = 0.167 <br> What is the probability that you start playing only with your second roll of the die? <br> P(N = 2) = (1 − p) p = 5/6 × 1/6 = 5/36 = 0.139. <br> What is the probability that you start playing only with your eighth roll of the die? <br> P(N = 8) = (1 − p)*7p = (5/6)*7 × 1/6 = 0.047 <br> Note X = 3 if the first two trials are failures and the third is a success. <br> As shown below, most likely to get a success on the 1st attempt, and then P decreases <br> ![image](https://user-images.githubusercontent.com/45914355/137300003-4f78a64c-aa8c-481f-ba80-bd0a2ee4248c.png) <br><br> Suppose that the proportion of defective silicon chips leaving a factory’s assembly line is 0.012. A quality inspector collects a random sample: she examines chips until she finds a defective one. What is the probability that she examines exactly ten chips? <br> ![image](https://user-images.githubusercontent.com/45914355/137300352-4a81629b-8db7-4dfe-a384-a912fd57bb4e.png)|
-|Code/Other|https://www.youtube.com/watch?v=d5iAWPnrH6w|
+|Code/Other|https://www.youtube.com/watch?v=d5iAWPnrH6w <br> ![image](https://user-images.githubusercontent.com/45914355/153507923-62e3d2cb-0f9b-4c68-99c0-59f854f2d20b.png)|
+
 
 
 |<img width=75/>|3.3 Geometric Probability Model - cdf (more/less that n trials until we get a success) <img width=725/>|
