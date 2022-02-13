@@ -136,7 +136,7 @@ Dataset terminology;
 |<img width=75/>|3.5 Uniformity - discrete uniform distribution <br>(calc p of random variable whose realisation all have equal likelihood (i.e rolling a 6 on a die))<img width=725/>|
 |---|---|
 |Detail|Any outcome as likely as any other <br> ![image](https://user-images.githubusercontent.com/45914355/137344802-07c5baf6-518d-4430-a7fb-651ff5748611.png)|
-|Example|..|
+|Example|Mean is limits of two bounds / 2, so for the roll of a dice.. (1+6)/2 = 3.5. Variance is... ((b-a + 1)^2 - 1) / 12, so for the dice roll... ((6-1 +1)^2 -1) / 12 = 2.917 |
 |Code/Other|https://www.youtube.com/watch?v=pc92J_DIwZo|
 
 |<img width=75/>|3.5 Uniformity - discrete uniform distribution - cdf <br>(calc cumulative p of random variable whose realisation all have equal likelihood (i.e getting number <20 in bingo)) <img width=725/>|
